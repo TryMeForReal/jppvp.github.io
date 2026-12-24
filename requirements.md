@@ -1,5 +1,5 @@
 # JPPVP サイト要件
 
-ユーザー提供のPVPBattles-Home.zipのホームページデザインを土台にし、日本のMinecraft PvPコミュニティJPPVP向けに内容とブランドを置き換える。TierListやそのリンクは掲載しない。サイトにはコミュニティ紹介、Sword・Axe・Pot・NethOP・SMP・UHC・Mace・EndGameのKit、Discord参加導線、サーバー準備中の案内を掲載する。
+ユーザー提供のPVPBattles-Home.zipのホームページデザインを土台に、日本のMinecraft PvPコミュニティJPPVP向けに内容とブランドを置き換える。TierListやそのリンクは掲載しない。サイトにはコミュニティ紹介、Sword・Axe・DiaPot・NethOP・SMP・UHC・Mace・VanillaのKit、Discord参加導線、サーバー準備中の案内を掲載する。
 
-剣と斧のアイコンはユーザー提供画像を用い、他のKitもピクセルアイテム風に揃える。サーバーIPは捏造しない。サイトはモバイル対応の静的ファイルとして構成する。
+Kitアイコンはユーザー提供のKitIcon.zip内の8枚を使い、JPPVPのロゴは別途提供画像を使う。英語表記にはユーザー提供のminecraft_font.ttfを適用する。日本語フォントはユーザーの指定待ち。サーバーIPは捏造しない。サイトはモバイル対応の静的ファイルとする。
