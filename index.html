@@ -4,60 +4,61 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080d1b">
-  <meta name="description" content="JPPVP — 日本のMinecraft PvPコミュニティ。自分のKitで腕を磨き、仲間と競い合おう。">
-  <title>JPPVP | 日本のMinecraft PvPコミュニティ</title>
+  <meta name="description" content="JPPVPは日本のMinecraft PvPコミュニティです。8種類のKitと参加方法を紹介しています。">
+  <title>JPPVP | Minecraft PvP Community</title>
   <link rel="icon" type="image/png" href="./assets/brand/jppvp-icon.png">
   <link rel="apple-touch-icon" href="./assets/brand/jppvp-icon.png">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="preload" href="./assets/fonts/minecraft_font-web.woff2?v=4" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/unifont_jp-16.0.02.otf?v=1" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="./styles.css?v=4">
   <script src="./script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="JPPVP ホーム"><img class="brand-icon" src="./assets/brand/jppvp-icon.png" alt=""><span class="brand-name">JPPVP<small>JAPAN PVP COMMUNITY</small></span></a>
+    <a class="brand" href="#top" aria-label="JPPVP ホーム">
+      <img class="brand-icon" src="./assets/brand/jppvp-icon.png" alt="">
+      <span class="brand-name">JPPVP<small>MINECRAFT PVP COMMUNITY</small></span>
+    </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く"><span></span><span></span></button>
-    <nav id="site-nav" aria-label="メインナビゲーション"><a href="#about">About</a><a href="#kits">Kits</a><a href="#community">Community</a><a href="#server">Server</a><a class="nav-discord" href="https://discord.gg/tyCm7xx4jz" target="_blank" rel="noopener noreferrer">Discord ↗</a></nav>
+    <nav id="site-nav" aria-label="メインナビゲーション">
+      <a href="#kits">Kit一覧</a><a href="#about">JPPVPについて</a><a href="#server">サーバー</a>
+      <a class="nav-discord" href="https://discord.gg/tyCm7xx4jz" target="_blank" rel="noopener noreferrer">Discord ↗</a>
+    </nav>
   </header>
 
   <main id="top">
     <section class="hero">
       <div class="hero-content">
-        <p class="eyebrow"><span class="status-dot"></span> JAPAN BASED · COMPETITIVE MINECRAFT PVP</p>
-        <h1>日本から、<br>次のステージへ。<br><span>JPPVP</span></h1>
-        <p class="hero-copy">好きなKitで腕を磨き、仲間と競い合おう。<br>JPPVPは、日本のMinecraft PvPコミュニティです。</p>
-        <div class="hero-actions"><a class="button primary" href="https://discord.gg/tyCm7xx4jz" target="_blank" rel="noopener noreferrer">Discordに参加 <span>↗</span></a><a class="button secondary" href="#kits">Kitをチェック <span>↓</span></a></div>
+        <p class="eyebrow">日本のMinecraft PvPコミュニティ</p>
+        <h1>マイクラPvPを、<br>日本語で遊ぶ。</h1>
+        <p class="hero-copy">JPPVPは、日本のプレイヤー向けのPvPコミュニティです。<br>Kitは8種類。サーバーは現在準備中です。</p>
+        <div class="hero-actions"><a class="button primary" href="https://discord.gg/tyCm7xx4jz" target="_blank" rel="noopener noreferrer">Discordを見る <span>↗</span></a><a class="button secondary" href="#kits">Kit一覧 <span>↓</span></a></div>
       </div>
-      <div class="hero-mark" aria-hidden="true"><div class="mark-ring"></div><div class="mark-core">JP<span>PVP</span></div><div class="mark-caption">FIGHT · IMPROVE · CONNECT</div></div>
-      <div class="hero-bottom"><span>01 / JAPAN'S PVP COMMUNITY</span><span>SCROLL TO EXPLORE ↓</span></div>
-    </section>
-
-    <section class="section" id="about">
-      <div class="section-heading"><p class="eyebrow">ABOUT JPPVP</p><h2>Minecraft PvPを、<span>もっと身近に。</span></h2><p>プレイヤーが実力を磨き、競い合える場所を目指しています。</p></div>
-      <div class="feature-grid">
-        <article class="feature-card"><span class="feature-number">01</span><div class="feature-symbol">◎</div><h3>Japan Network</h3><p>日本のプレイヤーが集まるPvPコミュニティ。サーバー環境は準備中です。</p></article>
-        <article class="feature-card"><span class="feature-number">02</span><div class="feature-symbol">⚔</div><h3>Competitive Kits</h3><p>SwordからVanillaまで、スタイルの違うKitで自分らしい戦い方を見つけよう。</p></article>
-        <article class="feature-card"><span class="feature-number">03</span><div class="feature-symbol">⌁</div><h3>Player Community</h3><p>Discordで最新情報をチェック。対戦相手や仲間とつながろう。</p></article>
-      </div>
+      <img class="hero-logo" src="./assets/brand/jppvp-icon.png" alt="JPPVPの剣のロゴ">
     </section>
 
     <section class="section kits-section" id="kits">
-      <div class="section-heading"><p class="eyebrow">FIND YOUR PLAYSTYLE</p><h2>Choose your <span>Kit.</span></h2><p>8つのKit、それぞれ違う戦い方。あなたのメインKitはどれ？</p></div>
+      <div class="section-heading"><div><p class="eyebrow">KITS</p><h2>Kit一覧</h2></div><p>使ってみたいKitを見つけてください。</p></div>
       <div class="kit-grid">
-        <article class="kit-card"><span class="kit-number">01</span><img src="./assets/kits/sword.png" alt="ドット絵のダイヤモンドソード" class="kit-icon"><h3>Sword</h3><p>剣で正面から勝負</p></article>
-        <article class="kit-card"><span class="kit-number">02</span><img src="./assets/kits/axe.png" alt="ドット絵のダイヤモンドアックス" class="kit-icon"><h3>Axe</h3><p>一撃を見極める重戦闘</p></article>
-        <article class="kit-card"><span class="kit-number">03</span><img src="./assets/kits/diapot.png" alt="DiaPot Kitのアイコン" class="kit-icon"><h3>DiaPot</h3><p>回復と攻撃の駆け引き</p></article>
-        <article class="kit-card"><span class="kit-number">04</span><img src="./assets/kits/nethop.png" alt="NethOP Kitのアイコン" class="kit-icon"><h3>NethOP</h3><p>ハイリスクな連戦バトル</p></article>
-        <article class="kit-card"><span class="kit-number">05</span><img src="./assets/kits/smp.png" alt="SMP Kitのアイコン" class="kit-icon"><h3>SMP</h3><p>装備と立ち回りで競う</p></article>
-        <article class="kit-card"><span class="kit-number">06</span><img src="./assets/kits/uhc.png" alt="UHC Kitのアイコン" class="kit-icon"><h3>UHC</h3><p>限られた回復で勝ち抜く</p></article>
-        <article class="kit-card"><span class="kit-number">07</span><img src="./assets/kits/mace.png" alt="Mace Kitのアイコン" class="kit-icon"><h3>Mace</h3><p>落下を狙う一撃必殺</p></article>
-        <article class="kit-card"><span class="kit-number">08</span><img src="./assets/kits/vanilla.png" alt="Vanilla Kitのアイコン" class="kit-icon"><h3>Vanilla</h3><p>バニラPvPの基本スタイル</p></article>
+        <article class="kit-card"><img src="./assets/kits/sword.png" alt="ダイヤモンドソード" class="kit-icon"><div><h3>Sword</h3><p>剣で戦う基本のKit</p></div></article>
+        <article class="kit-card"><img src="./assets/kits/axe.png" alt="ダイヤモンドアックス" class="kit-icon"><div><h3>Axe</h3><p>斧を使った近接戦</p></div></article>
+        <article class="kit-card"><img src="./assets/kits/diapot.png" alt="DiaPot Kitのアイコン" class="kit-icon"><div><h3>DiaPot</h3><p>ポーションを使う戦い</p></div></article>
+        <article class="kit-card"><img src="./assets/kits/nethop.png" alt="NethOP Kitのアイコン" class="kit-icon"><div><h3>NethOP</h3><p>ネザライト装備のPvP</p></div></article>
+        <article class="kit-card"><img src="./assets/kits/smp.png" alt="SMP Kitのアイコン" class="kit-icon"><div><h3>SMP</h3><p>サバイバル装備で対戦</p></div></article>
+        <article class="kit-card"><img src="./assets/kits/uhc.png" alt="UHC Kitのアイコン" class="kit-icon"><div><h3>UHC</h3><p>回復アイテムを管理して戦う</p></div></article>
+        <article class="kit-card"><img src="./assets/kits/mace.png" alt="Mace Kitのアイコン" class="kit-icon"><div><h3>Mace</h3><p>メイスを使ったPvP</p></div></article>
+        <article class="kit-card"><img src="./assets/kits/vanilla.png" alt="Vanilla Kitのアイコン" class="kit-icon"><div><h3>Vanilla</h3><p>バニラ装備で戦うKit</p></div></article>
       </div>
     </section>
 
-    <section class="section community" id="community"><div><p class="eyebrow">JOIN THE COMMUNITY</p><h2>Stay connected.</h2><p>お知らせやサポート、コミュニティへの参加は公式Discordで。</p></div><a class="button primary" href="https://discord.gg/tyCm7xx4jz" target="_blank" rel="noopener noreferrer">Discordに参加 <span>↗</span></a></section>
+    <section class="section about-section" id="about">
+      <div class="section-heading"><div><p class="eyebrow">ABOUT</p><h2>JPPVPについて</h2></div></div>
+      <div class="about-copy"><p>日本のMinecraft PvPプレイヤーが集まるコミュニティです。Kitの情報やサーバーの準備状況はDiscordで案内します。</p><a class="text-link" href="https://discord.gg/tyCm7xx4jz" target="_blank" rel="noopener noreferrer">Discordを開く <span>↗</span></a></div>
+    </section>
 
-    <section class="section server-section" id="server"><div class="server-status"><span class="status-dot"></span> SERVER STATUS <strong>COMING SOON</strong></div><h2>サーバーは<span>準備中。</span></h2><p>日本のプレイヤーが快適にPvPを楽しめる環境を準備しています。<br>最新情報はDiscordでお知らせします。</p><div class="server-region">REGION <b>JAPAN / TOKYO</b></div></section>
+    <section class="section server-section" id="server"><p class="eyebrow">SERVER</p><h2>サーバーは準備中です</h2><p>公開時期などの最新情報はDiscordでお知らせします。</p><a class="button secondary" href="https://discord.gg/tyCm7xx4jz" target="_blank" rel="noopener noreferrer">Discordで確認 <span>↗</span></a></section>
   </main>
 
-  <footer><a class="footer-brand" href="#top">JPPVP</a><span>日本のMinecraft PvPコミュニティ。</span><a class="footer-discord" href="https://discord.gg/tyCm7xx4jz" target="_blank" rel="noopener noreferrer">DISCORD ↗</a><small>© 2026 JPPVP COMMUNITY</small></footer>
+  <footer><a class="footer-brand" href="#top">JPPVP</a><span>日本のMinecraft PvPコミュニティ</span><a class="footer-discord" href="https://discord.gg/tyCm7xx4jz" target="_blank" rel="noopener noreferrer">Discord ↗</a><small>© 2026 JPPVP</small></footer>
 </body>
 </html>
