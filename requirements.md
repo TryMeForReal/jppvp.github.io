@@ -1,5 +1,5 @@
 # JPPVP サイト要件
 
-JPPVPは日本のMinecraft PvPコミュニティ／サーバーとして日本語で紹介する。旧サイト（PVPBattles）の公開内容を参考にしつつ、TierListは掲載しない。競技PvP、8種のKit、Discord、サーバー案内を中心に、PC・スマートフォン双方で閲覧できる構成にする。
+ユーザー提供のPVPBattles-Home.zipのホームページデザインを土台にし、日本のMinecraft PvPコミュニティJPPVP向けに内容とブランドを置き換える。TierListやそのリンクは掲載しない。サイトにはコミュニティ紹介、Sword・Axe・Pot・NethOP・SMP・UHC・Mace・EndGameのKit、Discord参加導線、サーバー準備中の案内を掲載する。
 
-サーバーの接続先IPや開設状況など、ユーザーから提供されていない情報は断定せず「準備中」とする。Discordリンクは旧サイトのものを引き継ぎ、GitHub Pagesで公開できる静的ファイル構成とする。
+剣と斧のアイコンはユーザー提供画像を用い、他のKitもピクセルアイテム風に揃える。サーバーIPは捏造しない。サイトはモバイル対応の静的ファイルとして構成する。
