@@ -87,7 +87,7 @@ h1 { margin: 0 0 20px; font-size: clamp(36px, 5.6vw, 64px); line-height: 1.3; le
 .button.secondary { background: transparent; }
 .button:hover { background: #1b2b45; border-color: var(--cyan); }
 .button.primary:hover { background: #80b4ff; }
-.hero-image { display: block; width: 100%; height: auto; margin-top: 44px; }
+.hero-image { display: block; width: min(100%, 640px); height: auto; margin: 44px auto 0; }
 .section { padding: 60px 0; border-bottom: 1px solid var(--line); }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
 .section-heading .eyebrow { margin-bottom: 4px; }
