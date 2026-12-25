@@ -11,6 +11,7 @@
   src: url("./assets/fonts/minecraft_font-web.woff2?v=4") format("woff2");
   font-style: normal;
   font-weight: 400;
+  size-adjust: 107%;
   font-display: block;
 }
 
