@@ -10,18 +10,18 @@
   <link rel="apple-touch-icon" href="./assets/brand/jppvp-icon.png">
   <link rel="preload" href="./assets/fonts/minecraft_font-web.woff2?v=4" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/fonts/unifont_jp-16.0.02.otf?v=1" as="font" type="font/otf" crossorigin>
-  <link rel="stylesheet" href="./styles.css?v=13">
+  <link rel="stylesheet" href="./styles.css?v=14">
   <script src="./script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="JPPVP ホーム">
+    <a class="brand" href="./" data-scroll-target="top" aria-label="JPPVP ホーム">
       <img class="brand-icon" src="./assets/brand/jppvp-icon.png" alt="">
       <span class="brand-name">JPPVP<small>MINECRAFT PVP COMMUNITY</small></span>
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く"><span></span><span></span></button>
     <nav id="site-nav" aria-label="メインナビゲーション">
-      <a href="#kits">Kit一覧</a><a href="#about">JPPVPについて</a><a class="nav-discord" href="#discord">Discord</a><a href="#server">サーバー</a>
+      <a href="./" data-scroll-target="top">Home</a><a href="./" data-scroll-target="kits">Tier</a><a class="nav-discord" href="./" data-scroll-target="discord">Support</a>
     </nav>
   </header>
 
@@ -31,7 +31,7 @@
         <p class="eyebrow">日本のMinecraft PvPコミュニティ</p>
         <h1>好きなKitで、<br>勝負の舞台へ。</h1>
         <p class="hero-copy">JPPVPは、日本のプレイヤー向けのPvPコミュニティです。<br>Kitは8種類。サーバーは現在準備中です。</p>
-        <div class="hero-actions"><a class="button primary" href="https://discord.gg/tyCm7xx4jz" target="_blank" rel="noopener noreferrer">Discordを見る <span>↗</span></a><a class="button secondary" href="#kits">Kit一覧 <span>↓</span></a></div>
+        <div class="hero-actions"><a class="button primary" href="https://discord.gg/tyCm7xx4jz" target="_blank" rel="noopener noreferrer">Discordを見る <span>↗</span></a><a class="button secondary" href="./" data-scroll-target="kits">Kit一覧 <span>↓</span></a></div>
       </div>
       <img class="hero-image" src="./INSTANT_CRYSTALS.png" alt="Minecraft PvPの対戦シーン">
     </section>
@@ -67,6 +67,6 @@
     <section class="section server-section" id="server"><p class="eyebrow">Server</p><h2>サーバーは準備中です</h2><p>公開時期などの最新情報はDiscordでお知らせします。</p><a class="button secondary" href="https://discord.gg/tyCm7xx4jz" target="_blank" rel="noopener noreferrer">Discordで確認 <span>↗</span></a></section>
   </main>
 
-  <footer><a class="footer-brand" href="#top">JPPVP</a><span>日本のMinecraft PvPコミュニティ</span><a class="footer-discord" href="https://discord.gg/tyCm7xx4jz" target="_blank" rel="noopener noreferrer">Discord ↗</a><small>© 2026 JPPVP. All rights reserved.</small></footer>
+  <footer><a class="footer-brand" href="./" data-scroll-target="top">JPPVP</a><span>日本のMinecraft PvPコミュニティ</span><a class="footer-discord" href="https://discord.gg/tyCm7xx4jz" target="_blank" rel="noopener noreferrer">Discord ↗</a><small>© 2026 JPPVP. All rights reserved.</small></footer>
 </body>
 </html>

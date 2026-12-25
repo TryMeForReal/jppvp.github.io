@@ -2,4 +2,6 @@
 
 ユーザー提供のPVPBattles-Home.zipのホームページデザインを土台に、日本のMinecraft PvPコミュニティJPPVP向けに内容とブランドを置き換える。TierListやそのリンクは掲載しない。サイトにはコミュニティ紹介、Sword・Axe・DiaPot・NethOP・SMP・UHC・Mace・VanillaのKit、Discord参加導線、サーバー準備中の案内を掲載する。
 
-Kitアイコンはユーザー提供のKitIcon.zip内の8枚を使い、JPPVPのロゴは別途提供画像を使う。英語表記にはユーザー提供のminecraft_font.ttfを適用する。日本語フォントはユーザーの指定待ち。サーバーIPは捏造しない。サイトはモバイル対応の静的ファイルとする。
+Kitアイコンはユーザー提供のKitIcon.zip内の8枚、JPPVPロゴとDiscord画像はユーザー提供の画像を使う。英語表記にはユーザー提供のMinecraftフォント、日本語本文にはUnifont JPを使う。サーバーIPは捏造しない。
+
+サイトはGitHub Pages向けのモバイル対応静的サイトとする。右上のメインナビゲーションは「Home | Tier | Support」とし、Homeはページ上部、TierはKit一覧、SupportはDiscord案内へ移動する。移動時にURLへ`#kits`などのフラグメントを残さず、既存のフラグメントURLでアクセスされた場合も該当箇所を維持したうえでURLを整理する。将来ナビ項目を別ページへ割り当てやすいよう、リンク先はデータ属性で管理する。

@@ -1,5 +1,21 @@
 const toggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#site-nav');
+const pageURL = `${window.location.pathname}${window.location.search}`;
+
+const legacyTarget = window.location.hash.slice(1);
+if (legacyTarget && document.getElementById(legacyTarget)) {
+  window.history.replaceState(null, '', pageURL);
+}
+
+document.querySelectorAll('[data-scroll-target]').forEach((link) => {
+  link.addEventListener('click', (event) => {
+    event.preventDefault();
+    const target = document.getElementById(link.dataset.scrollTarget);
+    if (!target) return;
+    window.history.replaceState(null, '', pageURL);
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
 
 toggle?.addEventListener('click', () => {
   const expanded = toggle.getAttribute('aria-expanded') === 'true';
