@@ -63,11 +63,8 @@ a { color: inherit; text-decoration: none; }
 .menu-toggle { display: none; }
 main { max-width: 1160px; margin: auto; padding: 0 clamp(18px, 5vw, 64px); }
 .hero {
-  min-height: 480px;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 250px;
-  align-items: center;
-  gap: 48px;
+  min-height: 0;
+  display: block;
   padding: 75px 0 80px;
   border-bottom: 1px solid var(--line);
 }
@@ -90,7 +87,7 @@ h1 { margin: 0 0 20px; font-size: clamp(36px, 5.6vw, 64px); line-height: 1.3; le
 .button.secondary { background: transparent; }
 .button:hover { background: #1b2b45; border-color: var(--cyan); }
 .button.primary:hover { background: #80b4ff; }
-.hero-logo { display: block; width: min(100%, 230px); justify-self: end; }
+.hero-image { display: block; width: 100%; height: auto; margin-top: 44px; }
 .section { padding: 60px 0; border-bottom: 1px solid var(--line); }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
 .section-heading .eyebrow { margin-bottom: 4px; }
@@ -136,8 +133,7 @@ footer {
 footer small { font-size: 11px; }
 
 @media (max-width: 760px) {
-  .hero { min-height: 0; grid-template-columns: minmax(0, 1fr) 150px; gap: 20px; padding: 62px 0; }
-  .hero-logo { width: 145px; }
+  .hero { padding: 62px 0; }
   .kit-card { padding-inline: 10px; gap: 12px; }
   .kit-icon { width: 58px; height: 58px; }
 }
@@ -153,10 +149,10 @@ footer small { font-size: 11px; }
   .site-header nav a { padding: 10px 0; border-bottom: 1px solid var(--line); }
   .site-header nav .nav-discord { margin-top: 8px; text-align: center; border: 1px solid var(--line); }
   main { padding-inline: 18px; }
-  .hero { display: block; padding: 54px 0 45px; }
+  .hero { padding: 54px 0 45px; }
   h1 { font-size: clamp(34px, 10vw, 48px); }
   .hero-copy { font-size: 14px; }
-  .hero-logo { width: min(100%, 180px); margin: 28px 0 0 auto; }
+  .hero-image { margin-top: 32px; }
   .section { padding: 44px 0; }
   .section-heading { display: block; }
   .section-heading > p { margin-top: 7px; }
