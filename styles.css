@@ -125,6 +125,10 @@ h1 { margin: 0 0 20px; font-size: clamp(36px, 5.6vw, 64px); line-height: 1.3; le
 .server-section { padding: 55px 0 70px; }
 .server-section h2 { margin-bottom: 8px; }
 .server-section > p:not(.eyebrow) { margin: 0 0 20px; color: var(--muted); }
+.server-details { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 18px 0 24px; }
+.server-details > div { display: flex; align-items: baseline; gap: 10px; }
+.server-details dt { color: var(--cyan); font-size: 13px; }
+.server-details dd { margin: 0; color: var(--text); font-size: 14px; }
 footer {
   max-width: 1160px;
   margin: auto;

@@ -10,6 +10,6 @@
 
 ## 内容と実装
 
-案内は日本語を中心とし、コミュニティ概要、Sword・Axe・DiaPot・NethOP・SMP・UHC・Mace・Vanillaの各Kit、Discord、サーバー準備中の表示を含む。TierListは掲載しない。ユーザー未提示の接続先IPは記載しない。HTML、CSS、軽量JavaScriptと画像ファイルで実装し、リポジトリルートからGitHub Pagesで配信する。
+案内は日本語を中心とし、コミュニティ概要、Sword・Axe・DiaPot・NethOP・SMP・UHC・Mace・Vanillaの各Kit、Discord、サーバー準備状況を含む。Server欄にはStatus: Offline、Region: Tokyo, Japanを表示する。TierListは掲載しない。ユーザー未提示の接続先IPは記載しない。HTML、CSS、軽量JavaScriptと画像ファイルで実装し、リポジトリルートからGitHub Pagesで配信する。
 
-右上のメインナビゲーションは「Home | Tier | Support」とし、Homeはページ上部、TierはKit一覧、SupportはDiscord案内に対応する。現状は同一ページ内をスクロール移動し、クリック時にURLのフラグメントを残さない。既存のフラグメント付きURLからのアクセスも、対象箇所を保ったままフラグメントを除去する。リンク先の指定をHTMLの`data-scroll-target`属性に分離し、将来別ページを作るとき各項目のhrefをページURLへ差し替えやすくする。
+右上のメインナビゲーションは「Home | Support」とし、Homeはページ上部、SupportはDiscord案内に対応する。現状は同一ページ内をスクロール移動し、クリック時にURLのフラグメントを残さない。既存のフラグメント付きURLからのアクセスも、対象箇所を保ったままフラグメントを除去する。リンク先の指定をHTMLの`data-scroll-target`属性に分離し、将来別ページを作るとき各項目のhrefをページURLへ差し替えやすくする。
