@@ -1,6 +1,23 @@
 const toggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#site-nav');
 const pageURL = `${window.location.pathname}${window.location.search}`;
+const navLinks = [...(nav?.querySelectorAll('[data-scroll-target]') ?? [])];
+const discordSection = document.getElementById('discord');
+
+function updateCurrentNav() {
+  if (!nav || !discordSection) return;
+  const headerOffset = (document.querySelector('.site-header')?.offsetHeight ?? 0) + 20;
+  const bounds = discordSection.getBoundingClientRect();
+  const currentTarget = bounds.top <= headerOffset && bounds.bottom > headerOffset ? 'discord' : 'top';
+  navLinks.forEach((link) => {
+    if (link.dataset.scrollTarget === currentTarget) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  });
+}
+
+window.addEventListener('scroll', updateCurrentNav, { passive: true });
+window.addEventListener('resize', updateCurrentNav);
+updateCurrentNav();
 
 const legacyTarget = window.location.hash.slice(1);
 if (legacyTarget && document.getElementById(legacyTarget)) {
